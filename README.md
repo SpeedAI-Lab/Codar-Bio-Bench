@@ -2,9 +2,32 @@
 
 **Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring**
 
-[Paper](https://arxiv.org/html/2612.25928v1) · [Dataset](https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-Bio-Bench) · [Quick start](#quick-start) · [Task catalog](#task-catalog) · [Data guide](docs/data.md) · [Run an agent](docs/running.md) · [Evaluation](docs/evaluation.md) · [Citation](CITATION.bib) · [中文指南](docs/zh.md)
+<div align="center">
+
+[![Project Page](https://img.shields.io/badge/Project-Page-0f766e?style=for-the-badge)](https://speedai.com/research/codar-bio-bench)
+[![ModelScope](https://img.shields.io/badge/ModelScope-Dataset-6d28d9?style=for-the-badge)](https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-Bio-Bench)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-f59e0b?style=for-the-badge)](https://huggingface.co/SpeedAI-Lab/Codar-Bio-Bench)
+[![GitHub](https://img.shields.io/badge/GitHub-Code-181717?style=for-the-badge&logo=github)](https://github.com/SpeedAI-Lab/Codar-Bio-Bench)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.25928-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/html/2612.25928v1)
+
+</div>
+
+SpeedAI Research Team
+
+[Quick start](#quick-start) · [Task catalog](#task-catalog) · [Data guide](docs/data.md) · [Run an agent](docs/running.md) · [Evaluation](docs/evaluation.md) · [中文指南](docs/zh.md)
 
 Codar-Bio-Bench asks an agent to conduct a study, not match a reference answer. Given a question and a prepared dataset, the agent chooses a method, runs the analysis, tests the stability of its findings, and links each claim to a report, a plot, and the table behind it. A defensible negative or inconclusive result can earn full credit.
+
+## Table of Contents
+
+- [Why Codar-Bio-Bench](#why-codar-bio-bench)
+- [Core findings](#core-findings)
+- [Quick start](#quick-start)
+- [Run one study](#run-one-study)
+- [Task catalog](#task-catalog)
+- [Evaluation signals](#evaluation-signals)
+- [Citation](#citation)
+- [License](#license)
 
 ## Why Codar-Bio-Bench
 
@@ -92,6 +115,52 @@ For a strict pass the score must reach 70, the evidence tier must reach L2 or L3
 
 The local adapter is not the original hosted infrastructure. Comparative runs require the same data export, isolation, resource budget, solver configuration, and judging protocol. This repository does not include a hidden-validation service or reproduce the paper's historical runs on its own.
 
-## Citation and license
+## Citation
 
-See [CITATION.bib](CITATION.bib) for the manuscript title and full author list. Cite the task version and Git revision alongside any reported results. The [MIT license](LICENSE) covers the software and accompanying benchmark material under its terms, not third-party datasets or trademarks. The SpeedAI mark identifies the project.
+If you use Codar-Bio-Bench in your research, please cite:
+
+```bibtex
+@misc{feng2026codarbiobench,
+  title = {{Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring}},
+  author = {Zhangchi Feng and
+            Yangyifei Luo and
+            Zhuoxiao Yang and
+            Yuen Zeng and
+            Wenhao Fang and
+            Peilin Li and
+            Junye Zhang and
+            Tao Zhou and
+            Chenyang Wang and
+            Chenhui Zhu and
+            Yilin Zhang and
+            Tianyang Gao and
+            Diandian Xin and
+            Yuanyuan Wang and
+            Shenghao Wan and
+            Fanhao Mu and
+            Xingyu Shi and
+            Harry Jiang and
+            Zhixin Cai and
+            Stella Lin and
+            Shichao Wang and
+            Jie Cao and
+            Ray Zhang and
+            Gaowei Fan and
+            Shiqi Gao and
+            Yanling Liao and
+            Yaowei Zheng and
+            Yifan Fu and
+            Yuanlong Yan and
+            Bingmiao Gao and
+            Richong Zhang and
+            Jianxin Li},
+  year = {2026},
+  note = {Preprint; benchmark task version 0.6.0}
+}
+```
+
+The full BibTeX entry is also available in [CITATION.bib](CITATION.bib). Cite the task version and Git revision alongside any reported results.
+
+## License
+
+The [MIT license](LICENSE) covers the software and accompanying benchmark material under its terms, not third-party datasets or trademarks. The SpeedAI mark identifies the project.
