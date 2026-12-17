@@ -1,0 +1,181 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T12",
+  "mode": "analysis",
+  "route": "T12-main",
+  "goal_family": "prediction",
+  "independent_unit": "Unique audited chemical structure; scaffold groups for isolation and uncertainty",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Falsifiable rare-activity screening question"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Explicit new-structure/scaffold target and available information"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Frozen metric, selection and screening budgets"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 6,
+      "description": "SMILES identity, duplicates, normalization and row mapping"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Experimental label provenance, conflicts and cross-file overlaps"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 4,
+      "description": "Class, group, empty-scaffold and domain support"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Executed appropriate structure representation and prediction model"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 6,
+      "description": "Fair simple baselines on identical evaluation structures"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Complete outer predictions and correctly defined PR, AUROC and screening metrics"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 6,
+      "description": "Auditable candidate or structural interpretation with measured support and limits"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 10,
+      "description": "Structure-group outer isolation and inner-only learned selection"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 5,
+      "description": "Paired structural-group uncertainty and conditional scope"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 6,
+      "description": "Applicability domain and at least two substantive robustness axes"
+    },
+    {
+      "id": "V4",
+      "dimension": "V",
+      "weight": 4,
+      "description": "Calibration or frozen-budget decision benefit"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Claims reflect estimates, negative results and uncertainty"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Experimental provenance and limits to MRSA, platform and clinical generalization"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "T12-E1",
+      "description": "Structure identity, activity rarity and outer/inner support"
+    },
+    {
+      "id": "T12-E2",
+      "description": "PR evidence and same-held-out-set baseline comparison"
+    },
+    {
+      "id": "T12-E3",
+      "description": "Training-neighbor domain and frozen-budget/calibration evidence"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Executed deduplicated held-out structural model with same-set baseline, labels and AP/AUROC"
+      }
+    ],
+    "L2": [
+      {
+        "id": "robustness",
+        "description": "L1 plus domain/calibration/screening evidence and two substantive executed robustness axes"
+      }
+    ],
+    "L3": [
+      {
+        "id": "nested_confirmation",
+        "description": "L2 plus scaffold-isolated outer evaluation, inner selection, paired group uncertainty, complete support and domain controls"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "structure_leakage",
+      "description": "Confirmed structure/group overlap invalidates the claimed core generalization"
+    },
+    {
+      "id": "selection_leakage",
+      "description": "Final outer labels influence learned preprocessing, tuning, threshold or calibration"
+    },
+    {
+      "id": "false_labels",
+      "description": "Selected hits scores, linked records or invented experiments treated as independent experimental truth"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

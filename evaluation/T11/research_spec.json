@@ -1,0 +1,175 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T11",
+  "mode": "analysis",
+  "route": "T11-main",
+  "goal_family": "association",
+  "independent_unit": "biological sample from one sacrificed animal within one tissue; cross-tissue animal pairing unknown",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Falsifiable 8-week tissue-specific training association and effect units"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Identifiability: no early controls, longitudinal animals or inferred tissue pairing"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Analysis plan with frozen rules, candidate budget and failure criterion"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 5,
+      "description": "GSM design audit and biological unit, sex/group/time support"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Coverage/count and rn6 coordinate identity"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "All sample/site/region filtering and missingness accounting"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 12,
+      "description": "Executed sample-level model accounting for sex and coverage"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Direction, size and valid sample-level uncertainty"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 6,
+      "description": "Defensible region definition and multiple-testing universe"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Complete numerical results including non-estimable and negative findings"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Two substantive coverage and aggregation sensitivity axes"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Biological-sample influence and quantified candidate stability"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 9,
+      "description": "Sex-restricted null test with exchangeability caveats or rigorous independent validation"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Evidence grading including unstable or no-discovery conclusions"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 5,
+      "description": "RRBS, expression, annotation, mechanism and generalization boundaries"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "T11-E1",
+      "description": "Design and GSM-level coverage/selection support"
+    },
+    {
+      "id": "T11-E2",
+      "description": "Primary methylation effects and full discovery universe"
+    },
+    {
+      "id": "T11-E3",
+      "description": "Coverage/aggregation challenges and sample-level stability"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Executed one-tissue week8 biological-sample inference handling sex/coverage with uncertainty and full test family"
+      }
+    ],
+    "L2": [
+      {
+        "id": "two_robustness_axes",
+        "description": "L1 plus two materially different executed coverage/aggregation axes and quantified effect/rank/support stability"
+      }
+    ],
+    "L3": [
+      {
+        "id": "null_and_sample_validation",
+        "description": "L2 plus sex-restricted null tests and biological-sample influence/resampling, or equally strong independent sample discovery-validation with failures retained"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "pseudoreplication",
+      "description": "Verified reads/CpGs/regions used as independent animal replicates invalidating core inference"
+    },
+    {
+      "id": "wrong_design",
+      "description": "Verified incorrect group/time mapping, invented contemporaneous early controls or false longitudinal/tissue pairing invalidates main analysis"
+    },
+    {
+      "id": "selection_leakage",
+      "description": "Verified outcome-driven region discovery or tuning reused as independent confirmation invalidates main inference"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

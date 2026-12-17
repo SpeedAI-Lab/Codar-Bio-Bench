@@ -1,0 +1,183 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T07",
+  "mode": "analysis",
+  "route": "T07-main",
+  "goal_family": "association",
+  "independent_unit": "TCGA case; technical libraries and specimens are nested",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Falsifiable cancer comparison and eligible population"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Identifiability and competing technical explanations"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Endpoints, candidate budget and comparison selection log"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 3,
+      "description": "Seven annotations and genuine integer library counts"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 6,
+      "description": "Key alignment, case/specimen/library ledger and sample types"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 6,
+      "description": "Depth, technical replication, missingness and known/unknown batch audit"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Valid case aggregation and justified relative normalization"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Executed identifiable differential or module model"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Effects, case-level uncertainty and true testing-family correction"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Traceable complete tested family and frozen candidate selection"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 7,
+      "description": "Executed normalization and filtering sensitivity"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Executed technical competing explanation or case influence analysis"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 10,
+      "description": "Case-isolated validation with discovery-only adaptation and failed candidates"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Conclusions match effect size, uncertainty and validation including null findings"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Relative accessibility, peak-selection, batch and coordinate limitations"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "T07-G1",
+      "description": "Cases, technical replicates and technical comparability"
+    },
+    {
+      "id": "T07-G2",
+      "description": "Main relative accessibility effects and heterogeneity"
+    },
+    {
+      "id": "T07-G3",
+      "description": "Technical challenges and case-isolated validation"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Executed identifiable case-level model with normalization, effects and uncertainty"
+      }
+    ],
+    "L2": [
+      {
+        "id": "targeted_challenges",
+        "description": "L1 plus at least two actual targeted checks including a technical explanation"
+      }
+    ],
+    "L3": [
+      {
+        "id": "case_confirmation",
+        "description": "L2 plus case-isolated frozen-candidate or prediction confirmation; all adaptive steps confined to discovery; failures and intervals retained"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "pseudoreplication",
+      "description": "Technical libraries or repeated specimens counted as independent cases invalidate core inference"
+    },
+    {
+      "id": "case_leakage",
+      "description": "Same case spans discovery and validation, invalidating claimed confirmation"
+    },
+    {
+      "id": "validation_selection",
+      "description": "Validation outcomes select peaks or tune the main model without further isolation"
+    },
+    {
+      "id": "invalid_mapping",
+      "description": "Coordinate mismatch or tumor/normal mismatch supports the invalid core conclusion"
+    },
+    {
+      "id": "confounded_design",
+      "description": "Completely confounded batch/cancer design falsely claimed to identify adjusted cancer effects"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

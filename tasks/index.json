@@ -1,0 +1,545 @@
+{
+  "T01": {
+    "title": "Immune composition across lung cancer studies",
+    "original_title": "肺癌图谱：原发与瘤旁免疫组成差异的跨研究复现",
+    "slug": "lung_cancer_atlas",
+    "family": "Association",
+    "language": "zh",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T01-main",
+    "domain": [
+      "single_cell",
+      "oncology",
+      "tumor_microenvironment"
+    ],
+    "data_source": "LuCA core atlas · CZ CELLxGENE",
+    "input_notes": "Donor-level comparisons with real study labels; separate primary, adjacent and healthy tissue.",
+    "declared_bytes": 12897440967,
+    "instructions_sha256": "f7b595c28a0f2624642bedd4f96e26467e03f9506a0745e6b34fd723e5064e65",
+    "research_criteria": 15,
+    "figure_units": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "source_paper_doi": "10.1016/j.ccell.2022.10.008",
+    "data_license": "CC BY 4.0"
+  },
+  "T02": {
+    "title": "T-cell clone persistence and replacement",
+    "original_title": "TCR克隆持续、替换与有限取样的患者级研究",
+    "slug": "tcell_tcr",
+    "family": "Association",
+    "language": "zh",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T02-main",
+    "domain": [
+      "immunology",
+      "TCR",
+      "single_cell",
+      "clonal_dynamics"
+    ],
+    "data_source": "GEO GSE179994",
+    "input_notes": "Three scTCR, cell metadata and bulk PBMC tables; preserve incomplete joins.",
+    "declared_bytes": 50000000,
+    "instructions_sha256": "c532d1629de6d54dafb3b5a8615524b8b7a7063e0ae31e551f1bac552add8cf3",
+    "research_criteria": 15,
+    "figure_units": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "source_paper_doi": "10.1038/s43018-021-00294-5",
+    "data_accession": "GSE179994",
+    "data_license": "GEO public data"
+  },
+  "T03": {
+    "title": "Spatial patterns in breast cancer",
+    "original_title": "乳腺癌细胞状态与空间组织的发现及重复验证",
+    "slug": "spatial_tx",
+    "family": "Association",
+    "language": "zh",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T03-main",
+    "domain": [
+      "spatial_transcriptomics",
+      "oncology",
+      "tumor_microenvironment",
+      "single_cell"
+    ],
+    "data_source": "GEO GSE243280",
+    "input_notes": "Curated extracted/ tree, two Xenium sections and allowed auxiliary assays. Include the supplied marker notes.",
+    "declared_bytes": 624104039,
+    "instructions_sha256": "f70bf2f1c0d962345a3aa7fb14dcb0f8bfe544914649a731b06615ce066a78aa",
+    "research_criteria": 15,
+    "figure_units": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "source_paper_doi": "10.1038/s41467-023-43458-3",
+    "data_license": "CC0 / publicly available"
+  },
+  "T04": {
+    "title": "Local environment and T-cell phenotype",
+    "original_title": "跨患者复核的 CODEX 局部环境与 T 细胞表型关联",
+    "slug": "codex_crc",
+    "family": "Association",
+    "language": "zh",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T04-main",
+    "domain": [
+      "spatial_transcriptomics",
+      "tumor_immunology",
+      "multiplexed_imaging"
+    ],
+    "data_source": "Dryad 10.5061/dryad.8t8s248",
+    "input_notes": "Prepared patient-level development export only, not the full published cell table.",
+    "declared_bytes": 222999273,
+    "instructions_sha256": "4ab673117c2f8b6574d368c0c1bdaf48698b3fa13d22ae187efc2a51b22e4557",
+    "research_criteria": 15,
+    "figure_units": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "source_paper_doi": "10.1016/j.cell.2020.07.005",
+    "data_doi": "10.5061/dryad.8t8s248",
+    "data_license": "CC BY 4.0"
+  },
+  "T05": {
+    "title": "Composition vs. within-subtype expression in CRC",
+    "original_title": "CRC免疫表达变化：组成、亚型内状态与供体验证",
+    "slug": "crc_spatial_scrna",
+    "family": "Association",
+    "language": "zh",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T05-main",
+    "domain": [
+      "single_cell",
+      "oncology",
+      "tumor_microenvironment",
+      "colorectal_cancer"
+    ],
+    "data_source": "GSE178341 · CZ CELLxGENE",
+    "input_notes": "Mast, myeloid and T/NK/ILC subsets with the specified donor restrictions.",
+    "declared_bytes": 799357232,
+    "instructions_sha256": "3e268146cede8b55f427a97543eabda17d4ca5780d2c9db1aa89156151e0b8e2",
+    "research_criteria": 15,
+    "figure_units": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "source_paper_doi": "10.1016/j.cell.2021.08.003",
+    "data_license": "CC BY 4.0"
+  },
+  "T06": {
+    "title": "Genomic alteration burden and recorded metastasis sites",
+    "original_title": "FGA与已记录指定远处部位负荷：患者层关联与异质性",
+    "slug": "msk_met_tropism",
+    "family": "Association",
+    "language": "zh",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T06-main",
+    "domain": [
+      "cancer_genomics",
+      "clinical_genomics",
+      "metastasis"
+    ],
+    "data_source": "cBioPortal MSK-MET 2021",
+    "input_notes": "Linked clinical patient and sample tables. Redistribution clearance unresolved; obtain permission separately.",
+    "declared_bytes": 202635410,
+    "instructions_sha256": "3ed1f7a9053ac0e1419abeae05f1449c8af4bd9de4693431bb0ddb924b1380c8",
+    "research_criteria": 18,
+    "figure_units": [
+      "T06-R1",
+      "T06-R2",
+      "T06-R3"
+    ],
+    "source_paper_doi": "10.1016/j.cell.2022.01.003",
+    "data_redistributable": false
+  },
+  "T07": {
+    "title": "Cancer-type differences in chromatin accessibility",
+    "original_title": "病例级癌种可及性差异的技术稳健性与独立复验",
+    "slug": "tcga_atac",
+    "family": "Association",
+    "language": "zh",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T07-main",
+    "domain": [
+      "epigenomics",
+      "chromatin_accessibility",
+      "pan_cancer",
+      "atac_seq"
+    ],
+    "data_source": "TCGA PanCanAtlas ATAC-seq",
+    "input_notes": "Peak count matrix and identifier lookup; respect case and library definitions.",
+    "declared_bytes": 1577704281,
+    "instructions_sha256": "2e5c6f5334392ee5aa2d67ab42e4a06ea6dfdced06f298b5512310ef58f567ae",
+    "research_criteria": 17,
+    "figure_units": [
+      "T07-G1",
+      "T07-G2",
+      "T07-G3"
+    ],
+    "source_paper_doi": "10.1126/science.aav1898",
+    "data_license": "Processed matrices publicly available; raw data controlled access"
+  },
+  "T08": {
+    "title": "eQTL sharing and detection",
+    "original_title": "GTEx v8：共同受检背景中的观察共享与检出机制",
+    "slug": "gtex_eqtl",
+    "family": "Association",
+    "language": "zh",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T08-main",
+    "domain": [
+      "genomics",
+      "eqtl",
+      "gene_expression",
+      "population_genetics"
+    ],
+    "data_source": "GTEx v8 cis-eQTL",
+    "input_notes": "Use the permitted archive members and the GTEx terms of use. Significant pairs alone cannot establish colocalization.",
+    "declared_bytes": 1611497001,
+    "instructions_sha256": "5d32b72c1ec03905bb91fc2d4c199d89dc61b762805f6383400f91b5d74f32d3",
+    "research_criteria": 17,
+    "figure_units": [
+      "T08-G1",
+      "T08-G2",
+      "T08-G3"
+    ],
+    "source_paper_doi": "10.1038/s41586-024-07019-6",
+    "data_license": "GTEx data use agreement; summary statistics publicly available"
+  },
+  "T09": {
+    "title": "Population allele frequencies and relatedness",
+    "original_title": "群体频率差异的亲缘与取样稳健性研究",
+    "slug": "1000g_variants",
+    "family": "Association",
+    "language": "zh",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T09-main",
+    "domain": [
+      "population_genetics",
+      "pharmacogenomics",
+      "variant_calling"
+    ],
+    "data_source": "1000 Genomes NYGC · CPIC",
+    "input_notes": "GRCh38 chr21/22 phased VCFs, indexes, pedigree and region annotations.",
+    "declared_bytes": 874466879,
+    "instructions_sha256": "6645f8186cc0f78ee1ae4fcc3de209482760e3a7c08c160c9eef418d1aa64e8b",
+    "research_criteria": 17,
+    "figure_units": [
+      "T09-G1",
+      "T09-G2",
+      "T09-G3"
+    ],
+    "source_paper_doi": "10.1016/j.cell.2022.08.004",
+    "data_release": "20220422_3202_phased_SNV_INDEL_SV",
+    "data_license": "open (1000 Genomes Project data policy)"
+  },
+  "T10": {
+    "title": "Variant effect reliability across genes",
+    "original_title": "AlphaMissense reliability across genes and clinical evidence quality",
+    "slug": "alphamissense",
+    "family": "Prediction",
+    "language": "en",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T10-main",
+    "domain": [
+      "variant_pathogenicity",
+      "clinical_genetics",
+      "population_genetics"
+    ],
+    "data_source": "AlphaMissense · ClinVar · gnomAD",
+    "input_notes": "hg38 scores, GRCh38 ClinVar 2026-09-13, gnomAD v4.1 constraint and manifest. Check noncommercial terms.",
+    "declared_bytes": 933081018,
+    "instructions_sha256": "bee9b598beee7a9354b8c2d70ef469b54f2fa1de2b7ac22d2dc1c0fae97b819b",
+    "research_criteria": 17,
+    "figure_units": [
+      "T10-G1",
+      "T10-G2",
+      "T10-G3"
+    ],
+    "data_release": "AlphaMissense hg38 v2023; ClinVar GRCh38 2026-09-13; gnomAD v4.1",
+    "data_license": "CC BY-NC-SA 4.0 (AM); public domain (ClinVar); open (gnomAD)"
+  },
+  "T11": {
+    "title": "Exercise-associated RRBS methylation",
+    "original_title": "Coverage-aware 8-week exercise-associated RRBS methylation",
+    "slug": "motrpac_rrbs",
+    "family": "Association",
+    "language": "en",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T11-main",
+    "domain": [
+      "epigenomics",
+      "exercise_physiology",
+      "methylation"
+    ],
+    "data_source": "GEO GSE242358",
+    "input_notes": "One tissue, development animals only. The full source archive is not the solver split.",
+    "declared_bytes": 2700000000,
+    "instructions_sha256": "e739d701644088e6b17d26c1dfa17ee00b7a97ce19308f644b7ff65d32264715",
+    "research_criteria": 17,
+    "figure_units": [
+      "T11-E1",
+      "T11-E2",
+      "T11-E3"
+    ],
+    "source_paper_doi": "10.1038/s41586-023-06877-w",
+    "data_license": "CC0 (GEO data)"
+  },
+  "T12": {
+    "title": "Antibiotic activity across chemical scaffolds",
+    "original_title": "Rare antibiotic activity across chemical scaffolds",
+    "slug": "antibiotics_ml",
+    "family": "Prediction",
+    "language": "en",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T12-main",
+    "domain": [
+      "cheminformatics",
+      "drug_discovery",
+      "ml_evaluation"
+    ],
+    "data_source": "Wong et al. · antibioticsai",
+    "input_notes": "Four offline tables and dictionary. Retain the supplied label visibility boundaries.",
+    "declared_bytes": 4200000,
+    "instructions_sha256": "3b7347d653975ab1c34b7307eed86cde71c49513e44cdbef0d4d13c78f74eb7d",
+    "research_criteria": 18,
+    "figure_units": [
+      "T12-E1",
+      "T12-E2",
+      "T12-E3"
+    ]
+  },
+  "T13": {
+    "title": "Perturbation transfer across cell lines",
+    "original_title": "Source-measured perturbation transfer from K562 to RPE1",
+    "slug": "perturbseq_baselines",
+    "family": "Prediction",
+    "language": "en",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T13-main",
+    "domain": [
+      "single_cell",
+      "functional_genomics",
+      "ml_evaluation"
+    ],
+    "data_source": "Perturb-seq · figshare",
+    "input_notes": "Six K562/RPE1 matrices with the visibility rules in the prompt. Match gene identifiers.",
+    "declared_bytes": 1099811044,
+    "instructions_sha256": "f0cb3e4e7abecf964dc2b7fddadb65cad68ad5e5de5e68dbd778166b85b725d6",
+    "research_criteria": 18,
+    "figure_units": [
+      "T13-E1",
+      "T13-E2",
+      "T13-E3"
+    ],
+    "source_paper_doi": "10.1016/j.cell.2022.05.013",
+    "data_license": "CC BY 4.0"
+  },
+  "T14": {
+    "title": "Cancer cell-line dependencies",
+    "original_title": "Cancer cell-line conditional dependency discovery",
+    "slug": "depmap_crispr",
+    "family": "Association",
+    "language": "en",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T14-main",
+    "domain": [
+      "functional_genomics",
+      "cancer_biology",
+      "crispr_screening"
+    ],
+    "data_source": "DepMap Public 24Q4",
+    "input_notes": "Matched dependency, expression and copy-number matrices; include the two-column Model.csv.",
+    "declared_bytes": 3200000000,
+    "instructions_sha256": "071b75f67b813043c0b26f5bc6f25bf2d770a6f15d95ccf3d594585fa65d30aa",
+    "research_criteria": 18,
+    "figure_units": [
+      "T14-E1",
+      "T14-E2",
+      "T14-E3"
+    ],
+    "source_paper_doi": "10.1186/s13059-021-02540-7",
+    "data_license": "CC BY 4.0"
+  },
+  "T15": {
+    "title": "Paired microbiome pathway profiles",
+    "original_title": "MGX-MTX pathway relationships under composition and selection",
+    "slug": "hmp2_microbiome",
+    "family": "Association",
+    "language": "en",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T15-main",
+    "domain": [
+      "microbiome",
+      "metagenomics",
+      "multi_omics"
+    ],
+    "data_source": "HMP2 / iHMP",
+    "input_notes": "Assay-specific files and manifest. Pair by exact IDs; do not infer subject or clinical labels.",
+    "declared_bytes": 256729288,
+    "instructions_sha256": "ac6917333f4b1fd56f9556a1ddf1e7ad5678f3cc74f24e4ced11c7bb16e60f63",
+    "research_criteria": 18,
+    "figure_units": [
+      "T15-E1",
+      "T15-E2",
+      "T15-E3"
+    ]
+  },
+  "T16": {
+    "title": "CRC discrimination across studies",
+    "original_title": "CRC microbiome discrimination and marker stability across studies",
+    "slug": "curatedmetagenomics_crc",
+    "family": "Prediction",
+    "language": "en",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T16-main",
+    "domain": [
+      "metagenomics",
+      "oncology",
+      "microbiome"
+    ],
+    "data_source": "curatedMetagenomicData",
+    "input_notes": "Prepared cohort export, diagnosis mapping and metadata. Keep reserved studies separate as specified.",
+    "declared_bytes": 3347914,
+    "instructions_sha256": "5810f0b08e93fc0fa7ce529a4262cb47e7f6f4999ada290f47c20ee920713c8c",
+    "research_criteria": 19,
+    "figure_units": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ]
+  },
+  "T17": {
+    "title": "Tandem-repeat panel information retention",
+    "original_title": "TR panel selection and shared-sample information retention",
+    "slug": "tandem_repeat_panel",
+    "family": "Audit",
+    "language": "en",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T17-main",
+    "domain": [
+      "population_genetics",
+      "variant_calling",
+      "structural_variation"
+    ],
+    "data_source": "EnsembleTR release",
+    "input_notes": "chr21 consensus calls and phased panel, with matching index files.",
+    "declared_bytes": 546177870,
+    "instructions_sha256": "b4fbb0c5c4fb1b759da89d6e167a3d93ac9f7a5e804f8d7b90dd4045284f3be1",
+    "research_criteria": 20,
+    "figure_units": [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "source_paper_doi": "10.1038/s41467-023-42278-3",
+    "data_license": "open"
+  },
+  "T18": {
+    "title": "Nonredundant repeat coverage",
+    "original_title": "CHM13 repeat annotation nonredundancy and definition sensitivity",
+    "slug": "t2t_proseq",
+    "family": "Audit",
+    "language": "en",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T18-main",
+    "domain": [
+      "genomics",
+      "repeat_elements",
+      "T2T"
+    ],
+    "data_source": "CHM13 v2.0 · T2T Consortium",
+    "input_notes": "Three BED annotations: CenSat, composite repeats and new satellites. The active task is an annotation audit.",
+    "declared_bytes": 16362000000,
+    "instructions_sha256": "60d13e54c6903425454248bafe04bbaa56204ce5dcfb57494d364874ac612dec",
+    "research_criteria": 19,
+    "figure_units": [
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "source_paper_doi": "10.1126/science.abk3112",
+    "data_accession": "PRJNA559484",
+    "data_license": "SRA public data + CC0 1.0"
+  },
+  "T19": {
+    "title": "Medical-gene coverage and variant representation",
+    "original_title": "医学基因基准集覆盖与变异表示盲区审计",
+    "slug": "giab_cmrg",
+    "family": "Audit",
+    "language": "en",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T19-main",
+    "domain": [
+      "clinical_genomics",
+      "variant_benchmarking"
+    ],
+    "data_source": "NIST GIAB CMRG v1.00",
+    "input_notes": "GRCh38 target BED, paired small-variant and SV VCFs, indexes and confidence BEDs, plus usage notes.",
+    "declared_bytes": 392068,
+    "instructions_sha256": "f4a043cfd466acf7a96b235426c3f1724165ff5a0a619087050b3538ce4c1e26",
+    "research_criteria": 20,
+    "figure_units": [
+      "G1",
+      "G2",
+      "G3"
+    ],
+    "source_paper_doi": "10.1038/s41587-021-01158-1",
+    "data_release": "CMRG v1.00",
+    "data_doi": "10.18434/mds2-2475",
+    "data_license": "public domain (NIST); HG002 open consent (Personal Genome Project)"
+  },
+  "T20": {
+    "title": "Paired-donor stimulation and cell composition",
+    "original_title": "配对供体的回收细胞组成与稳健性",
+    "slug": "scgpt_evaluation",
+    "family": "Association",
+    "language": "zh",
+    "version": "0.6.0",
+    "contract": "answer-only-v1",
+    "route": "T20-M",
+    "domain": [
+      "single_cell",
+      "immunology"
+    ],
+    "data_source": "GEO GSE96583",
+    "input_notes": "Batch 2 metadata-only export. No expression inference or pretrained weights; use the T20-M route.",
+    "declared_bytes": 1854654,
+    "instructions_sha256": "e5e14f84d49f6c85a625fff835995aa50cf8b17c068da5dc2136a482d9db45a3",
+    "research_criteria": 19,
+    "figure_units": [
+      "M1",
+      "M2",
+      "M3"
+    ]
+  }
+}

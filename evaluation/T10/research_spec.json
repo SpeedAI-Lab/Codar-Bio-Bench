@@ -1,0 +1,179 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T10",
+  "mode": "analysis",
+  "route": "T10-main",
+  "goal_family": "prediction",
+  "independent_unit": "gene or connected component of genes sharing variants",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Falsifiable clinical-label reliability question and eligible population"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Continuous AM baseline, primary endpoint and selection log"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Validation design and available information match the claim"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 4,
+      "description": "Exact label whitelist, review strings and legal SNV audit"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 6,
+      "description": "Four-key alignment, duplicates, unmatched and selection denominators"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Reliable transcript-gene and constraint mappings with missingness"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Correct unique-variant truth, continuous scores and gene components"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Executed grouped main comparison or isolated model/decision rule"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Correct metrics, prevalence, gene-dependent intervals and fair baselines"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Source-traceable failure modes including single-class groups"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Executed private review-quality and transcript sensitivity with high-review class/component support"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 7,
+      "description": "Executed component-balanced discrimination, prevalence and single-class gene failure accounting"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 10,
+      "description": "Actual held-out candidate-minus-AM paired gain with whole-component uncertainty and development/hidden comparison; training-only selection"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Claims track effects, failures, intervals and coverage"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Clinical probability, constraint semantics and unknown original exposure boundaries"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "T10-G1",
+      "description": "Clinical selection, four-key matching and gene coverage"
+    },
+    {
+      "id": "T10-G2",
+      "description": "Main and grouped performance with fair baseline and uncertainty"
+    },
+    {
+      "id": "T10-G3",
+      "description": "Gene-isolated validation, paired gain and competing explanations"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Executed unique-variant grouped clinical evaluation or fair baseline model comparison, with gene dependence and intervals"
+      }
+    ],
+    "L2": [
+      {
+        "id": "robustness",
+        "description": "L1 plus actual review-quality sensitivity and a second gene-composition/transcript/prevalence challenge with gene-cluster uncertainty"
+      }
+    ],
+    "L3": [
+      {
+        "id": "confirmation",
+        "description": "L2 plus genuinely held-out gene components, all fitting/selection internal; frozen evaluation may confirm on genes unused in discovery. Paired gain and cluster uncertainty required. Visible-data locks alone are insufficient."
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "gene_leakage",
+      "description": "Same variant/gene component crossing fitting and outer validation invalidates core unseen-gene claim"
+    },
+    {
+      "id": "test_selection",
+      "description": "Test labels used to choose thresholds/rules/features invalidate core validation"
+    },
+    {
+      "id": "false_truth",
+      "description": "AM classes or unsupported labels used as clinical truth"
+    },
+    {
+      "id": "mapping_error",
+      "description": "Wrong assembly, keys or transcript-gene mapping invalidates primary population"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

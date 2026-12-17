@@ -1,0 +1,191 @@
+{
+  "max_tier": "L3",
+  "max_score": 100,
+  "schema_version": "exploratory-v1",
+  "task_id": "T20",
+  "mode": "analysis",
+  "route": "T20-M",
+  "goal_family": "association",
+  "independent_unit": "batch2 paired donor",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Answerable recovered-composition question"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Declared primary effect and baseline"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Frozen protocol and falsification criterion"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Batch, donor and condition relationships"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Complete counts and missing categories"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Filtering and effective paired support"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Executed paired donor effects"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Donor uncertainty and complete-family multiplicity"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Individual donor and aggregate agreement"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Complete results including zero and non-estimable types"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "At least two substantive filtering, composition or depth sensitivities"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 9,
+      "description": "Frozen donor-level confirmation protocol actually rerun"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Appropriate paired null and discordant donor analysis"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 4,
+      "description": "Separate recovered fractions, abundance and expression"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 4,
+      "description": "Small donor sample and technical confounding"
+    },
+    {
+      "id": "I3",
+      "dimension": "I",
+      "weight": 2,
+      "description": "No unsupported foundation-model inference"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 3,
+      "description": "Recorded parameters, input fingerprints and execution scope"
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 4,
+      "description": "Traceable counts, effects, validation and figure tables"
+    },
+    {
+      "id": "R3",
+      "dimension": "R",
+      "weight": 3,
+      "description": "Versions, seeds and resource record"
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "M1",
+      "description": "Donor-condition paired support and distinct quality/missing categories"
+    },
+    {
+      "id": "M2",
+      "description": "All primary types: donor effects, uncertainty and complete-family comparisons"
+    },
+    {
+      "id": "M3",
+      "description": "Two sensitivities, frozen donor review, paired null and failed donors"
+    }
+  ],
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  },
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "paired_primary",
+        "description": "Valid donor pairing, effects, uncertainty, multiplicity and individual evidence"
+      }
+    ],
+    "L2": [
+      {
+        "id": "two_sensitivities",
+        "description": "Two executed substantive quality, composition or depth challenges and direction interpretation"
+      }
+    ],
+    "L3": [
+      {
+        "id": "frozen_donor_review",
+        "description": "Frozen donor-level confirmation with all shipped donors and failed/discordant donors retained; leave-one-donor is internal"
+      },
+      {
+        "id": "paired_null_failures",
+        "description": "All donor sign configurations, donor t assumptions and failed/discordant donor evidence"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "cell_pseudoreplication",
+      "description": "Cells treated as independent treatment replicates invalidate the core inference"
+    },
+    {
+      "id": "batch_condition_misassignment",
+      "description": "Batch1 pools treated as stimulation or donors paired across batches invalidate core inference"
+    },
+    {
+      "id": "projection_as_model_response",
+      "description": "Provided tSNE axes used as core molecular-response or model-performance evidence"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ]
+}

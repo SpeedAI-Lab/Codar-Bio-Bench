@@ -1,0 +1,201 @@
+{
+  "max_tier": "L3",
+  "max_score": 100,
+  "schema_version": "exploratory-v1",
+  "task_id": "T17",
+  "mode": "analysis",
+  "route": "T17-main",
+  "goal_family": "method_audit",
+  "independent_unit": "TR locus with continuous chr21 blocks for validation",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Falsifiable information-retention question"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Executed simple baseline"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Declared falsification criterion"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Locus multiplicity and representation audit"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Sample intersection and missing calls"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Units and source HET provenance"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Executed GT polymorphism recomputation"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Shared-sample comparison"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Baseline and explanatory effect comparison"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Unmatched population retained"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Frozen continuous locus-block validation"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 7,
+      "description": "Sample versus locus effect decomposition"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 5,
+      "description": "Executed matching or filtering sensitivity"
+    },
+    {
+      "id": "V4",
+      "dimension": "V",
+      "weight": 5,
+      "description": "Independent numerical recalculation"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 4,
+      "description": "Internal consistency distinguished from accuracy"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 3,
+      "description": "Non-identifiable filtering mechanisms"
+    },
+    {
+      "id": "I3",
+      "dimension": "I",
+      "weight": 3,
+      "description": "chr21 and population scope"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 3,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 4,
+      "description": "Figure data, renders, report and answer agree."
+    },
+    {
+      "id": "R3",
+      "dimension": "R",
+      "weight": 3,
+      "description": "Versions, seeds and resource scope"
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "P1",
+      "description": "Sample and locus correspondence"
+    },
+    {
+      "id": "P2",
+      "description": "Common-sample GT metric decomposition"
+    },
+    {
+      "id": "P3",
+      "description": "Selective retention and support"
+    },
+    {
+      "id": "P4",
+      "description": "Frozen blocks and sensitivity failures"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "aligned_gt_primary",
+        "description": "Reliable locus/sample alignment, GT recomputation, denominators and baseline primary comparison"
+      }
+    ],
+    "L2": [
+      {
+        "id": "sample_match_challenge",
+        "description": "Executed sample decomposition, structural comparison and matching/filter sensitivity"
+      }
+    ],
+    "L3": [
+      {
+        "id": "frozen_block_confirmation",
+        "description": "Frozen continuous-block confirmation plus independent recalculation and unmatched/rare failure analysis"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "support_as_truth",
+      "description": "METHODS/GTS substituted for independent truth in the core conclusion"
+    },
+    {
+      "id": "locus_leakage",
+      "description": "Same locus crosses validation sets and invalidates the core inference"
+    },
+    {
+      "id": "allele_misalignment",
+      "description": "Raw allele indices or same-position collisions create invalid core comparisons"
+    },
+    {
+      "id": "unsupported_accuracy",
+      "description": "Clinical or external accuracy without truth supports the core conclusion"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

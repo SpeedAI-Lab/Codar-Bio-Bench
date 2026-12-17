@@ -1,0 +1,179 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T09",
+  "mode": "analysis",
+  "route": "T09-main",
+  "goal_family": "association",
+  "independent_unit": "Pedigree connected component for sample inference; physical variant blocks for locus sensitivity",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Define region, population and primary estimand"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Candidate selection and competing explanations"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Falsifiable validation and scope"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 4,
+      "description": "VCF identity, coordinates, alleles and missingness"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 6,
+      "description": "GT pedigree matching and connected families"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "CPIC provenance and consistent cohort definitions"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Correct dosage, AC/AN and AF construction"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Valid main contrast and declared estimator"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Effect magnitude with appropriate uncertainty"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Complete auditable variant-level evidence"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Executed kinship and composition sensitivity"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 7,
+      "description": "LD/block/window/missingness or background challenge"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 10,
+      "description": "Family-isolated confirmation or equally strong joint validation"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Conclusions follow positive or negative evidence"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Functional, clinical, candidate and representativeness boundaries"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "T09-G1",
+      "description": "Population, pedigree and site-selection structure"
+    },
+    {
+      "id": "T09-G2",
+      "description": "Regional allele-frequency contrast and effect"
+    },
+    {
+      "id": "T09-G3",
+      "description": "Kinship, composition and validation stability"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Executed correct genotype/count based population contrast with auditable sites"
+      }
+    ],
+    "L2": [
+      {
+        "id": "robustness",
+        "description": "L1 plus actual kinship handling, composition/missingness/window challenge and valid uncertainty unit"
+      }
+    ],
+    "L3": [
+      {
+        "id": "confirmation",
+        "description": "L2 plus family-isolated candidate confirmation or prelocked region joint family resampling, population leave-out and matched-background evidence"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "family_leakage",
+      "description": "Family overlap or related individuals treated as independent invalidates core inference"
+    },
+    {
+      "id": "wrong_denominator",
+      "description": "Missing GT counted as reference or dosage/AN error invalidates main frequency contrast"
+    },
+    {
+      "id": "mixed_cohort",
+      "description": "All and unrelated cohorts mixed across populations in main comparison"
+    },
+    {
+      "id": "unsupported_clinical_claim",
+      "description": "External CPIC frequencies masquerade as cohort GT, de novo candidates as confirmed, or regional averages support prescriptions"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

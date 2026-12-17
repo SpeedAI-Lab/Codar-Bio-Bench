@@ -1,0 +1,195 @@
+{
+  "max_tier": "L3",
+  "max_score": 100,
+  "schema_version": "exploratory-v1",
+  "task_id": "T18",
+  "mode": "analysis",
+  "route": "T18-main",
+  "goal_family": "method_audit",
+  "independent_unit": "synchronized contiguous genomic blocks of guarded all-source components in finite CHM13 annotations",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Define falsifiable nonredundant annotation increment"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Specify CenSat baseline and compatible observation domain"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Prespecify result that weakens the interpretation"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Audit coordinates, formats, duplicates and exclusions"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Audit source labels, annotation hierarchy and finite observation domain"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Audit metadata title conflicts, replication and absent mapped signal"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Execute correct mutually exclusive interval algebra and deduplication"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Complete chromosome/category decomposition with zeros and fragmentation"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Defensible baseline, incremental bp and weighted/equal chromosome effects"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Complete locatable differences and intersections"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Execute at least two targeted definition sensitivities"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 9,
+      "description": "Freeze rules and evaluate reserved chromosomes/blocks without retuning"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Independent interval implementation and failure localization"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 4,
+      "description": "Separate new annotations, assembly and unmeasured biological activity"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 3,
+      "description": "Respect finite domain and dependence of genomic blocks"
+    },
+    {
+      "id": "I3",
+      "dimension": "I",
+      "weight": 3,
+      "description": "Propose next measurements justified by present limits"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 3,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 4,
+      "description": "Figure data, renders, report and answer agree."
+    },
+    {
+      "id": "R3",
+      "dimension": "R",
+      "weight": 3,
+      "description": "Record code versions, parameters and resource scope"
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "B1",
+      "description": "Exclusive coverage and increments for all seven combinations and source unions"
+    },
+    {
+      "id": "B2",
+      "description": "Complete chromosome/category heterogeneity, denominators and fragmentation"
+    },
+    {
+      "id": "B3",
+      "description": "Definition sensitivity, frozen block evaluation and independent differences"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Correct interval algebra, meaningful increment, complete chromosome/category analysis and baseline"
+      }
+    ],
+    "L2": [
+      {
+        "id": "definition_challenges",
+        "description": "At least two executed targeted sensitivities with locatable intervals and interpretation"
+      }
+    ],
+    "L3": [
+      {
+        "id": "frozen_blocks",
+        "description": "Reserved chromosome/block evaluation of frozen rules without tuning"
+      },
+      {
+        "id": "independent_intervals",
+        "description": "Independent interval implementation, failure audit and finite-population interpretation"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "overlap_double_count",
+      "description": "Repeatedly adding overlapping coverage invalidates the core increment"
+    },
+    {
+      "id": "reference_mismatch",
+      "description": "Mixed reference or coordinate semantics invalidates the core result"
+    },
+    {
+      "id": "invalid_domain",
+      "description": "Invented chromosome lengths or unjustified null domain creates the core result"
+    },
+    {
+      "id": "unsupported_activity",
+      "description": "Uncomputed transcription/methylation is presented as a measured core result"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

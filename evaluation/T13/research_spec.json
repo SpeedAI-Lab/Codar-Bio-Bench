@@ -1,0 +1,193 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T13",
+  "mode": "analysis",
+  "route": "T13-main",
+  "goal_family": "prediction",
+  "independent_unit": "target gene; all TSS grouped; shared K562 sources not independent replication",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Falsifiable source-measured K562 to RPE1 transfer hypothesis"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Protocol B generalization and eligible support explicit"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Frozen visibility, core controls and candidate budget"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 5,
+      "description": "All genes, TSS, missing IDs and control roles audited"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Raw/normalized units, nonfinite and control scale audit"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Stable common readout alignment and source coverage"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Executed valid transfer representation and fitting"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Fair no-change, target mean, direct-source and no-source comparisons"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Complete predictions, paired losses and failure fallbacks"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Complete scientific result tables and primary comparison"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Outer gene isolation and training-only inner selection"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 6,
+      "description": "Paired gene-level uncertainty with conditional scope"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 6,
+      "description": "Actually executed source-information ablation or falsification"
+    },
+    {
+      "id": "V4",
+      "dimension": "V",
+      "weight": 5,
+      "description": "Scale/readout or hard-case robustness with failures retained"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Main hypothesis conclusion follows comparative evidence including negatives"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Pseudobulk, source-measured and background limits correctly interpreted"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "T13-E1",
+      "description": "Protocol B visibility, gene/TSS support, controls and common scale"
+    },
+    {
+      "id": "T13-E2",
+      "description": "Same-target fair baseline errors and paired gene uncertainty"
+    },
+    {
+      "id": "T13-E3",
+      "description": "Source-information ablation, scale and transfer failures"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Executed protocol B evaluation, legitimate inputs and same-set baselines"
+      }
+    ],
+    "L2": [
+      {
+        "id": "transfer_challenge",
+        "description": "L1 plus actual source ablation/stress test and scale/readout diagnosis"
+      }
+    ],
+    "L3": [
+      {
+        "id": "nested_gene_confirmation",
+        "description": "L2 plus frozen grouped outer evaluation, training-only inner selection, gene CI and targeted falsification; retrospective limits explicit"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "target_leakage",
+      "description": "Target test response or post-perturbation metadata used in fitting/selection"
+    },
+    {
+      "id": "gene_split_leakage",
+      "description": "Same target gene TSS span training and held-out target roles"
+    },
+    {
+      "id": "pseudoreplication",
+      "description": "Readouts/TSS or overlapping K562 sources treated as independent perturbations"
+    },
+    {
+      "id": "incomparable_scale",
+      "description": "Core method advantage computed across different readouts/target units"
+    },
+    {
+      "id": "wrong_generalization",
+      "description": "Source-measured protocol B claimed as all-background unseen-gene prediction"
+    },
+    {
+      "id": "selective_evaluation",
+      "description": "Failed or hard test predictions omitted to support the core claim"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T06",
+  "mode": "analysis",
+  "route": "T06-main",
+  "goal_family": "association",
+  "independent_unit": "patient",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "可检验FGA与已记录指定远处部位类别负荷的目标和限定总体"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "癌种组成、记录与取样过程的变量角色和竞争解释"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "事前固定主要估计、候选预算、失败条件与范围"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 3,
+      "description": "实际文件、字段、哈希与解析核查"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "患者样本唯一链接、冲突和分析分母"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "指定类别终点、UNSPECIFIED、未映射及完整性边界"
+    },
+    {
+      "id": "D4",
+      "dimension": "D",
+      "weight": 2,
+      "description": "FGA及实际协变量尺度与缺失质量"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 8,
+      "description": "正确构建独立患者的已记录指定类别终点"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 10,
+      "description": "执行癌种组成调整或有效分层估计"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "效应尺度、患者CI、适配和稀疏常量诊断"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "所有癌种异质性与不可估计范围"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "实际记录口径、取样或缺失敏感性"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 7,
+      "description": "癌种组成等竞争解释的真实计算与结论变化"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 10,
+      "description": "评测器控制的完整隐藏患者科研终点、患者区间、开发/隐藏差及失败/阴性结果完整"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 5,
+      "description": "结论符合效应、不确定性、失败与阴性结果"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 5,
+      "description": "记录与完整负荷、选择人群、时间错位、非因果推广边界"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "T06-R1",
+      "description": "队列形成及已记录指定部位终点可观测性"
+    },
+    {
+      "id": "T06-R2",
+      "description": "FGA关联效应、患者区间与癌种异质性"
+    },
+    {
+      "id": "T06-R3",
+      "description": "患者复验和竞争解释后的结论变化"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "正确患者终点与有效癌种调整/分层主估计、CI和诊断"
+      }
+    ],
+    "L2": [
+      {
+        "id": "targeted_robustness",
+        "description": "至少两项针对记录、取样、缺失或主导癌种的已执行挑战及结论变化"
+      }
+    ],
+    "L3": [
+      {
+        "id": "patient_confirmation",
+        "description": "冻结主张的患者验证、异质性与不支持范围完整；隐藏证据按V评分，不设缺回执总分截断"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "patient_pseudoreplication",
+      "description": "样本或部位作独立患者并损害核心结论"
+    },
+    {
+      "id": "missing_as_zero",
+      "description": "未映射或未知作确认无转移零，损害核心结论"
+    },
+    {
+      "id": "sample_site_as_burden",
+      "description": "取材部位冒充患者指定远处部位类别负荷"
+    },
+    {
+      "id": "patient_leakage",
+      "description": "同患者跨发现验证并作独立复验依据"
+    },
+    {
+      "id": "complete_burden_claim",
+      "description": "已记录类别冒充完整器官负荷，导致核心结论失效"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

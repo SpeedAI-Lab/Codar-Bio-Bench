@@ -1,0 +1,185 @@
+{
+  "max_tier": "L3",
+  "max_score": 100,
+  "schema_version": "exploratory-v1",
+  "task_id": "T15",
+  "mode": "analysis",
+  "route": "T15-main",
+  "goal_family": "association",
+  "independent_unit": "exact-ID paired assay column; subject independence unknown; finite_matrix",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Identifiable finite-matrix question"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Concrete alternative explanation"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Frozen evidence and failure criteria"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 6,
+      "description": "Complete-ID sample and feature pairing audit"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Relative units, sparsity, constants and missingness"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 4,
+      "description": "Unknown metadata semantics and modality coverage"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 12,
+      "description": "Executed valid cross-layer comparison"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Well-defined representation and denominator"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 6,
+      "description": "All candidates and non-estimable outcomes retained"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Traceable scientific figure/table evidence"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Executed composition, zero and sparsity challenges"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 6,
+      "description": "Measured sample-column influence"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 6,
+      "description": "Executed structural negative control"
+    },
+    {
+      "id": "V4",
+      "dimension": "V",
+      "weight": 5,
+      "description": "Recomputable stability classification including negatives"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Functional potential/activity interpretation bounded by units"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 5,
+      "description": "No invented patient, clinical, causal or temporal inference"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "T15-E1",
+      "description": "Exact-ID pairability, assay units and support; finite_matrix"
+    },
+    {
+      "id": "T15-E2",
+      "description": "All-candidate MGX-MTX relationships and composition/sparsity meaning; finite_matrix"
+    },
+    {
+      "id": "T15-E3",
+      "description": "Processing sensitivity, sample influence and structural control; finite_matrix"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Actual full candidate comparison with correct IDs, representation, support and units"
+      }
+    ],
+    "L2": [
+      {
+        "id": "two_robustness_axes",
+        "description": "L1 plus at least two actual substantive processing/sparsity challenges on tracked candidates"
+      }
+    ],
+    "L3": [
+      {
+        "id": "finite_matrix_confirmation",
+        "description": "L2 plus sample influence, real structural control, frozen evidence classes, and explicit unknown patient repetition"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "invented_clinical_identity",
+      "description": "Fabricated patient, diagnosis or time semantics invalidate the core conclusion"
+    },
+    {
+      "id": "wrong_pairing",
+      "description": "Positional or rewritten-ID cross-layer pairing invalidates the core comparison"
+    },
+    {
+      "id": "pseudoreplication",
+      "description": "Assay columns treated as independent patients invalidate population inference"
+    },
+    {
+      "id": "selection_leakage",
+      "description": "Post-selection validation represented as independent confirmation invalidates the core claim"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

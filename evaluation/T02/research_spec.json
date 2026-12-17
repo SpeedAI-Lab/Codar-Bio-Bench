@@ -1,0 +1,167 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T02",
+  "mode": "analysis",
+  "route": "T02-main",
+  "goal_family": "association",
+  "independent_unit": "patient; combine all post samples within patient without outcome-driven selection",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 5,
+      "description": "Falsifiable same-sequence persistence/replacement versus sampling question and endpoint"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 5,
+      "description": "Patient unit, sample pairing, categorical stage and validation/failure plan"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Unique cell IDs, left join coverage and patient/sample consistency"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Primary/secondary chains, nt/aa/beta definitions and missingness audit"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Exact versus candidate bulk/sc mapping, reads/cells and sampling boundaries"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 12,
+      "description": "Sequence-identical clone tracking and effects for every patient and sample"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Detection/measurement uncertainty and justified primary inference"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Complete endpoints/controls and candidate history with multiplicity/post-selection handled"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 10,
+      "description": "Executed quantitative depth/coverage and chain-definition sensitivity"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 10,
+      "description": "Patient-level small-sample inference and leave-one-patient influence"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 5,
+      "description": "Prespecified negative/null calibration or valid limited cross-platform corroboration"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 6,
+      "description": "Distinguishes dominance, same-clone change, nondetection and biological novelty"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 4,
+      "description": "No unsupported antigen, therapeutic causality or clinical validation claims"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "E1",
+      "description": "Same-sequence persistence/replacement across paired samples, counts, residual mass and nondetection"
+    },
+    {
+      "id": "E2",
+      "description": "Depth, clone definition and detection uncertainty with realized sensitivity results"
+    },
+    {
+      "id": "E3",
+      "description": "All-patient effects, small-sample inference, influence and null/negative evidence"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Correct clone identity; each post retained; patient effect, detection uncertainty and sequence table from executed analysis"
+      }
+    ],
+    "L2": [
+      {
+        "id": "robustness",
+        "description": "L1 plus realized repeated depth/coverage and definition or missingness challenges; all patients/candidates retained"
+      }
+    ],
+    "L3": [
+      {
+        "id": "confirmation",
+        "description": "L2 plus justified patient exact/interval inference, leave-one-patient influence and declared negative/null calibration; posterior route needs prior sensitivity and measurement checks"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "pseudoreplication",
+      "description": "Cells, clones, post samples or simulation draws counted as independent patients, invalidating the main inference"
+    },
+    {
+      "id": "patient_leakage",
+      "description": "Patient split across purported independent development/validation sets, invalidating core validation"
+    },
+    {
+      "id": "time_mispairing",
+      "description": "Post indices interpreted as verified chronology or candidate bulk matches as verified time pairs, invalidating the core conclusion"
+    },
+    {
+      "id": "clone_identity",
+      "description": "Beta-only or changing sample maxima passed off as identical dual-chain clones, invalidating the core conclusion"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

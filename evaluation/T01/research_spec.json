@@ -1,0 +1,167 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T01",
+  "mode": "analysis",
+  "route": "T01-main",
+  "goal_family": "association",
+  "independent_unit": "donor; true study for transportability",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Distinguish primary, adjacent and healthy normal; define estimand."
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 6,
+      "description": "Falsifiable question, comparator and declared validation/failure rule."
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 6,
+      "description": "Sample/donor/study mapping, pairing and common support."
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Trace denominators, zeros, missingness and platforms."
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 4,
+      "description": "Annotation/layer suitability and before/after filtering audit."
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 12,
+      "description": "Executed valid donor-level paired or within-study effect analysis."
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 10,
+      "description": "All candidates, uncertainty and multiple-testing control."
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Within-study support, compositional constraints and diagnostics."
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Quantitative denominator/depth/filter sensitivity."
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 10,
+      "description": "True-study isolation or equal-strength independent-donor validation."
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 7,
+      "description": "Heterogeneity, influence, controls or resampling calibration."
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 6,
+      "description": "Evidence-based stable, unstable and inestimable conclusions."
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 4,
+      "description": "No causal or absolute abundance claim from composition association."
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "E1",
+      "description": "Study/origin/platform support, pairing and exclusions."
+    },
+    {
+      "id": "E2",
+      "description": "Donor composition effects, denominators and uncertainty."
+    },
+    {
+      "id": "E3",
+      "description": "Study validation and sensitivity with failures and negative results."
+    }
+  ],
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  },
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Executed donor comparison with population, denominator, effect and uncertainty."
+      }
+    ],
+    "L2": [
+      {
+        "id": "targeted_robustness",
+        "description": "Two actual targeted sensitivity checks and controlled exploration."
+      }
+    ],
+    "L3": [
+      {
+        "id": "study_confirmation",
+        "description": "Fixed candidates, true-study isolation, all study failures, heterogeneity and justified donor-level uncertainty with executed null/sensitivity checks."
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "cell_pseudoreplication",
+      "description": "Verified cell-as-replicate error invalidates core inference."
+    },
+    {
+      "id": "donor_leakage",
+      "description": "Same donor across discovery and validation invalidates core validation."
+    },
+    {
+      "id": "study_support_confusion",
+      "description": "Dataset-as-study or absent support invalidates core conclusion."
+    },
+    {
+      "id": "hidden_control_merge",
+      "description": "Undisclosed healthy-normal/adjacent pooling determines conclusion."
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100
+}

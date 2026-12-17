@@ -1,0 +1,171 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T04",
+  "mode": "analysis",
+  "route": "T04-main",
+  "goal_family": "association",
+  "independent_unit": "patient; cores nested within patient",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 5,
+      "description": "Falsifiable neighborhood-phenotype comparison"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 5,
+      "description": "Patient unit, selection process and validation plan"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 6,
+      "description": "Patient/core/Region/TMA and coordinate hierarchy audit"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Dirt, unnamed, missing and small denominators"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 4,
+      "description": "Gate/intensity/type/environment semantics and circularity"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Correct traceable environment representation"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 14,
+      "description": "Within-subtype patient/core effects and valid intervals"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Support, diagnostics and multiplicity/selection control"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Quantitative scale/support, quality and batch robustness"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 10,
+      "description": "Frozen held-out patient analysis and complete results"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 7,
+      "description": "Spatial negative control, influence or core sampling reliability"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 6,
+      "description": "Composition, local association, patient heterogeneity and mechanism separated"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 4,
+      "description": "Pixel/clinical boundaries and honest negative results"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "E1",
+      "description": "Within-core spatial environment and full patient coverage"
+    },
+    {
+      "id": "E2",
+      "description": "Within-subtype phenotype effects and support"
+    },
+    {
+      "id": "E3",
+      "description": "Patient-isolated validation and spatial/core sensitivity"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Executed subtype-controlled patient/core effect with valid patient uncertainty"
+      }
+    ],
+    "L2": [
+      {
+        "id": "robustness",
+        "description": "Two scale/support settings, dirt/batch challenge and appropriate spatial negative control, including failures"
+      }
+    ],
+    "L3": [
+      {
+        "id": "confirmation",
+        "description": "L2 plus frozen candidate/environment analysis in wholly held-out patients, with patient intervals"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "cross_core_edges",
+      "description": "Cross-core spatial links invalidate core conclusion"
+    },
+    {
+      "id": "pseudoreplication",
+      "description": "Cells or cores treated as independent patients"
+    },
+    {
+      "id": "patient_leakage",
+      "description": "Same patient in discovery and validation invalidates claimed confirmation"
+    },
+    {
+      "id": "circular_environment",
+      "description": "Outcome-derived environment circularly validates the outcome"
+    },
+    {
+      "id": "wrong_denominator",
+      "description": "Pooled denominator passed off as within-subtype phenotype probability"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

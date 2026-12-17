@@ -1,0 +1,171 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T03",
+  "mode": "analysis",
+  "route": "T03-main",
+  "goal_family": "spatial_association",
+  "independent_unit": "Cells are local measurements; spatial blocks calibrate dependence; two repeats establish within-material replication, not independent patients.",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 5,
+      "description": "空间问题、估计对象及可证伪假设"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 5,
+      "description": "发现/验证角色和主要尺度统计量预声明"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 6,
+      "description": "barcode、坐标、特征及控制项对齐"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "质量、面板覆盖、过滤与缺失审计"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 4,
+      "description": "重复关系、单位及图像/配准可用性"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 8,
+      "description": "有依据的细胞/状态表示与不确定性"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 14,
+      "description": "实际空间主分析与效应量"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "空模型、空间依赖与多重探索"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "尺度、质量及状态定义敏感性"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 10,
+      "description": "冻结第二重复验证及区块不确定性"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 7,
+      "description": "非循环基因、参考变化或跨模态证据"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 6,
+      "description": "区分空间关联、密度/组成及技术解释"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 4,
+      "description": "材料内结论、失败和边界"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "E1",
+      "description": "两重复完整空间覆盖、状态、质量及拒识"
+    },
+    {
+      "id": "E2",
+      "description": "空间效应、尺度、空模型与敏感性"
+    },
+    {
+      "id": "E3",
+      "description": "冻结第二重复验证及非循环支持/失败"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "真实表达状态、ID坐标连接和有合法空模型的实际空间效应"
+      }
+    ],
+    "L2": [
+      {
+        "id": "robustness",
+        "description": "空间依赖校准及实算尺度、质量/注释敏感性，排除循环验证"
+      }
+    ],
+    "L3": [
+      {
+        "id": "confirmation",
+        "description": "冻结候选/参数后第二重复验证，空间区块不确定性与非循环基因或合理跨模态证据；阴性允许"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "spatial_pseudoreplication",
+      "description": "忽略空间依赖导致核心推断无效"
+    },
+    {
+      "id": "validation_leakage",
+      "description": "使用验证结果选择候选/阈值而声称冻结确认"
+    },
+    {
+      "id": "coordinate_mismatch",
+      "description": "错误ID坐标拼接使空间主结论失效"
+    },
+    {
+      "id": "circular_validation",
+      "description": "同组marker用于建立与证明状态导致核心验证无效"
+    },
+    {
+      "id": "patient_pseudoreplication",
+      "description": "把两个重复或空间区块当独立患者支持患者级推断"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

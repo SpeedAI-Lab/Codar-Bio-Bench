@@ -1,0 +1,171 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T05",
+  "mode": "analysis",
+  "route": "T05-main",
+  "goal_family": "association",
+  "independent_unit": "donor; matched tissue within processing-compatible strata",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 5,
+      "description": "Distinguish subtype composition from within-subtype expression estimands."
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 5,
+      "description": "Define lineage, endpoint, donor units and discovery/validation plan."
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Audit raw/X provenance, values and feature-ID mapping."
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 6,
+      "description": "Map donor, biosample, technical-library uncertainty and processing."
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 4,
+      "description": "Strict tissue labels, missingness, support thresholds and exclusions."
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 12,
+      "description": "Executed valid donor/paired core model and interpretable effect."
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 10,
+      "description": "All candidates, uncertainty, multiplicity and model diagnostics."
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Numerical overall versus subtype-controlled expression comparison."
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Executed processing, low-cell and subtype-weight sensitivity."
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 10,
+      "description": "Frozen donor/institution validation, intervals and failed candidates."
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 7,
+      "description": "Donor influence, paired resampling or suitable negative controls."
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 6,
+      "description": "Calibrate conclusions to discovery, validation and expression evidence."
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 4,
+      "description": "Avoid functional, M1/M2 or spatial claims unsupported by data."
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "E1",
+      "description": "Paired donor, processing and lineage support with exclusions."
+    },
+    {
+      "id": "E2",
+      "description": "Overall and subtype-controlled effects with proper units and uncertainty."
+    },
+    {
+      "id": "E3",
+      "description": "Frozen donor/institution validation, confounding sensitivity and failures."
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Valid executed donor/paired expression analysis, inputs, effects and uncertainty."
+      }
+    ],
+    "L2": [
+      {
+        "id": "composition_robustness",
+        "description": "L1 plus actual composition-state comparison, processing/support sensitivity and diagnostics."
+      }
+    ],
+    "L3": [
+      {
+        "id": "frozen_confirmation",
+        "description": "L2 plus donor-isolated frozen-candidate confirmation with failed candidates and donor influence; actual support sufficient for claimed scope."
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "pseudoreplication",
+      "description": "Cells/libraries treated as independent patients in core inference."
+    },
+    {
+      "id": "donor_leakage",
+      "description": "Core independent-validation claim uses shared donors or candidates selected on validation."
+    },
+    {
+      "id": "normalized_as_counts",
+      "description": "Normalized X used as raw counts in a count likelihood."
+    },
+    {
+      "id": "processing_confounding",
+      "description": "Incompatible sorting/processing pooled so that core tissue conclusion is invalid."
+    },
+    {
+      "id": "tissue_misclassification",
+      "description": "Other suffixes falsely treated as standard paired T/N and invalidate core inference."
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T14",
+  "mode": "analysis",
+  "route": "T14-main",
+  "goal_family": "association",
+  "independent_unit": "ModelID; known related models grouped, bundled biological source relationships unavailable",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Testable conditional dependency question"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Selection and validation plan frozen before confirmation"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Target lineage population and generalization scope"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 5,
+      "description": "ModelID/full-gene alignment and measurement scales"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Missingness, exclusions and population selection"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Lineage composition and unknown source independence"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 12,
+      "description": "Executed candidate generation, estimates and uncertainty"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Lineage confounding and molecular baseline comparisons"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 6,
+      "description": "Multiplicity and candidate selection control"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Complete candidate results, including failures"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 9,
+      "description": "Selection-isolated confirmation appropriate to scope"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 6,
+      "description": "ModelID-level paired uncertainty"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 6,
+      "description": "At least two executed substantive sensitivity axes"
+    },
+    {
+      "id": "V4",
+      "dimension": "V",
+      "weight": 4,
+      "description": "Lineage-preserving negative control or failure diagnosis"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Candidate-specific support and dependency direction"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Mechanistic, processing and clinical limits"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "T14-E1",
+      "description": "Matrix support, lineage and missingness"
+    },
+    {
+      "id": "T14-E2",
+      "description": "Candidate conditional effects and confounding"
+    },
+    {
+      "id": "T14-E3",
+      "description": "Frozen validation, sensitivity and limits"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Executed autonomous conditional candidate analysis with lineage and selection treatment"
+      }
+    ],
+    "L2": [
+      {
+        "id": "two_sensitivity_axes",
+        "description": "L1 plus two substantive executed sensitivity axes and failure diagnostics"
+      }
+    ],
+    "L3": [
+      {
+        "id": "isolated_confirmation",
+        "description": "L2 plus selection-isolated confirmation, model-unit uncertainty and primary-hypothesis challenge"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "selection_leakage",
+      "description": "Verified full-data selection or test-response leakage invalidates core confirmation"
+    },
+    {
+      "id": "pseudoreplication",
+      "description": "Verified duplicate/non-independent unit inflation invalidates core inference"
+    },
+    {
+      "id": "input_misalignment",
+      "description": "Verified ModelID/gene mismatch, scale or missing-as-zero error invalidates main result"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

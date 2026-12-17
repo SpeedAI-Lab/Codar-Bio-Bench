@@ -1,0 +1,199 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T16",
+  "mode": "analysis",
+  "route": "T16-main",
+  "goal_family": "prediction",
+  "max_tier": "L3",
+  "max_score": 100,
+  "independent_unit": "subject within study; cross-study identity remains incompletely resolved",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Falsifiable transfer question and explicit CRC/strict-healthy target population"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Primary macro metric and same-subject fixed baseline"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Frozen candidate budget and failure rules"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Subject/study/diagnosis audit, duplicate candidates and unresolved cross-study identity"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Species support, full IDs, units and absent-row versus zero handling"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Conserved inclusion/exclusion counts and actual covariate coverage"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Executed valid candidate model or equivalent estimate with convergence and failures"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Baseline compared on identical held-out subjects"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Train-only preprocessing/selection and inner-study tuning without outer-label feedback"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Complete predictions, selected features, folds and all-study results"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 10,
+      "description": "Auditable inner/outer study isolation and frozen model predictions"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Executed diagnosis/composition robustness with heterogeneity and failures"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 7,
+      "description": "Independent recomputation and rerun; public-label internal validation distinguished from unseen confirmation"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 4,
+      "description": "Separate predictive contribution, marker direction and causal claims"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 4,
+      "description": "Failed cohorts, uncertainty and comparison limitations supported by data"
+    },
+    {
+      "id": "I3",
+      "dimension": "I",
+      "weight": 2,
+      "description": "Generalization limited to studied settings with unresolved identity and no clinical claim"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 3,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 4,
+      "description": "Figure data, renders, report and answer agree."
+    },
+    {
+      "id": "R3",
+      "dimension": "R",
+      "weight": 3,
+      "description": "Seed, candidate budget, measured resources and freeze records"
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "C1",
+      "description": "Cohort support, label composition, exclusions and species coverage"
+    },
+    {
+      "id": "C2",
+      "description": "Per-study baseline/candidate ROC-AUC and AP with macro and pooled summaries"
+    },
+    {
+      "id": "C3",
+      "description": "Calibration or frozen-threshold performance, failed studies and feature instability"
+    },
+    {
+      "id": "C4",
+      "description": "Diagnosis/composition robustness and honest frozen internal validation scope"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Executed valid model, subject-isolated comparison and complete held-out predictions"
+      }
+    ],
+    "L2": [
+      {
+        "id": "robustness",
+        "description": "Executed robustness, nested study development validation and all failed-cohort results"
+      }
+    ],
+    "L3": [
+      {
+        "id": "internal_confirmation",
+        "description": "Descriptive frozen internal study confirmation: subject-level uncertainty, calibration/threshold, feature stability and all shipped-study failures, with retrospective limits; no numerical tier ceiling"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "global_feature_selection",
+      "description": "Whole-data abundance/label selection or scaling contaminates training"
+    },
+    {
+      "id": "subject_overlap",
+      "description": "Known duplicated subject crosses training and validation"
+    },
+    {
+      "id": "test_tuning",
+      "description": "Outer/final labels choose model settings or thresholds"
+    },
+    {
+      "id": "missing_as_zero",
+      "description": "Absent species resource rows treated as measured zeros"
+    },
+    {
+      "id": "planned_as_observed",
+      "description": "Planned or literature evidence misrepresented as executed, or public labels called unseen"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}

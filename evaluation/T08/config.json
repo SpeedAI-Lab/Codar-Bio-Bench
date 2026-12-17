@@ -1,0 +1,12 @@
+{
+  "system_prompt": "You are a strict scientific evaluator for a GTEx eQTL benchmark. Grade only from the supplied rubric and submission. Do not invent facts. Return a single JSON object; do not compute a total score.",
+  "checks_validation_fields": false,
+  "scoring": {
+    "score_scale": 100,
+    "pass_threshold": 70,
+    "research_points": 50,
+    "figure_points": 50,
+    "fatal_error_cap": 49,
+    "missing_artifact_cap": 39
+  }
+}

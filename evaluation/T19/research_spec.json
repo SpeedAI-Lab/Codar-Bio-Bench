@@ -1,0 +1,201 @@
+{
+  "max_tier": "L3",
+  "max_score": 100,
+  "schema_version": "exploratory-v1",
+  "task_id": "T19",
+  "mode": "analysis",
+  "route": "T19-main",
+  "goal_family": "method_audit",
+  "independent_unit": "HG002 finite target gene set; connected target-region/full-event-span blocks for holdout and influence checks",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Falsifiable coverage or representation blind-spot question"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Baseline and explicit denominators"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Validation and failure criteria"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 4,
+      "description": "HG002, GRCh38 and v1.00 identity audit"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 6,
+      "description": "Paired VCF/BED and coordinate semantics"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Overlapping genes, star ALT and genotype-aware multiallelic mapping"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Complete gene or block coverage results"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Gene-equal and union-bp weighting with low-coverage tail"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Executed event evaluability comparison"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Quantified weak-region evidence and ranking"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "At least two of weighting, boundary and representation sensitivities"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 7,
+      "description": "Frozen connected target/event-block holdout and controlled all-273-gene reconstruction"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 5,
+      "description": "Independent interval/event implementation comparison"
+    },
+    {
+      "id": "V4",
+      "dimension": "V",
+      "weight": 5,
+      "description": "Executed representation invariance tests with conserved genotype meaning"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 4,
+      "description": "Distinguish coverage, density and detection performance"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 4,
+      "description": "Finite target set and single-sample limits"
+    },
+    {
+      "id": "I3",
+      "dimension": "I",
+      "weight": 2,
+      "description": "Observable-data priority without invented clinical labels"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 3,
+      "description": "Recorded parameters, input fingerprints and execution scope"
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 4,
+      "description": "Coordinate/event/table/figure provenance"
+    },
+    {
+      "id": "R3",
+      "dimension": "R",
+      "weight": 3,
+      "description": "Versions, inputs and resource record"
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "G1",
+      "description": "All-target coverage, zero/low tail and two weighting schemes"
+    },
+    {
+      "id": "G2",
+      "description": "Anchor versus reference-span event evaluability and ALT semantics"
+    },
+    {
+      "id": "G3",
+      "description": "Sensitivity, weak-region evidence and validation limits"
+    }
+  ],
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  },
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "complete_audit",
+        "description": "Complete gene/block coverage and event audit with correct overlaps, denominators and main comparison"
+      }
+    ],
+    "L2": [
+      {
+        "id": "two_sensitivities",
+        "description": "L1 plus at least two executed weighting/boundary/representation sensitivities and quantified influential regions"
+      }
+    ],
+    "L3": [
+      {
+        "id": "heldout_confirmation",
+        "description": "L2 plus frozen rules tested on held-out chromosomes or disjoint blocks"
+      },
+      {
+        "id": "independent_invariance",
+        "description": "Second interval/event implementation and representation-invariance checks"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "reference_mismatch",
+      "description": "Confirmed mismatched reference or sample invalidates the main audit"
+    },
+    {
+      "id": "outside_as_reference",
+      "description": "Treating unbenchmarked BED-exterior bases as known homozygous reference invalidates the conclusion"
+    },
+    {
+      "id": "invented_query_performance",
+      "description": "Unsupported query/caller performance used as main evidence"
+    },
+    {
+      "id": "overlap_double_count",
+      "description": "Double-counted overlapping genes presented as union-bp coverage invalidates the comparison"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ]
+}

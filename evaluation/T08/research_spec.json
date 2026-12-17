@@ -1,0 +1,187 @@
+{
+  "schema_version": "exploratory-v1",
+  "task_id": "T08",
+  "mode": "analysis",
+  "route": "T08-main",
+  "goal_family": "association",
+  "independent_unit": "Gene/chromosome summaries; correlated variant-gene pairs and overlapping donors are not independent replicates",
+  "criteria": [
+    {
+      "id": "Q1",
+      "dimension": "Q",
+      "weight": 4,
+      "description": "Identifiable observed-sharing question and explicit estimand"
+    },
+    {
+      "id": "Q2",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Selection mechanism and executed competing explanation"
+    },
+    {
+      "id": "Q3",
+      "dimension": "Q",
+      "weight": 3,
+      "description": "Declared region validation, failure rule and scope"
+    },
+    {
+      "id": "D1",
+      "dimension": "D",
+      "weight": 4,
+      "description": "Read and audit all three archive types and actual fields"
+    },
+    {
+      "id": "D2",
+      "dimension": "D",
+      "weight": 6,
+      "description": "Correct units, joint tested-gene background and missing semantics"
+    },
+    {
+      "id": "D3",
+      "dimension": "D",
+      "weight": 5,
+      "description": "Sample counts, donor overlap and genomic mapping audit"
+    },
+    {
+      "id": "A1",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Correct distinct gene/pair units and comparable population"
+    },
+    {
+      "id": "A2",
+      "dimension": "A",
+      "weight": 10,
+      "description": "Executed observed-sharing primary comparison with baseline"
+    },
+    {
+      "id": "A3",
+      "dimension": "A",
+      "weight": 8,
+      "description": "Effect and uncertainty respect genomic correlation or finite-set scope"
+    },
+    {
+      "id": "A4",
+      "dimension": "A",
+      "weight": 4,
+      "description": "Complete source and candidate/result ledger within declared scope"
+    },
+    {
+      "id": "V1",
+      "dimension": "V",
+      "weight": 8,
+      "description": "Executed unit and threshold/background sensitivity"
+    },
+    {
+      "id": "V2",
+      "dimension": "V",
+      "weight": 7,
+      "description": "Quantified sample size, distance/precision or selection challenge"
+    },
+    {
+      "id": "V3",
+      "dimension": "V",
+      "weight": 10,
+      "description": "Frozen separated-region validation or equally strong block evidence"
+    },
+    {
+      "id": "I1",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Conclusions confined to observed detected sets"
+    },
+    {
+      "id": "I2",
+      "dimension": "I",
+      "weight": 5,
+      "description": "Power, LD, overlapping donors and transfer limits"
+    },
+    {
+      "id": "R1",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Versions, seeds, input fingerprints and execution record in answer/report."
+    },
+    {
+      "id": "R2",
+      "dimension": "R",
+      "weight": 5,
+      "description": "Figure data, renders, report and answer agree."
+    }
+  ],
+  "figure_units": [
+    {
+      "id": "T08-G1",
+      "description": "Comparable tested background and detection conditions"
+    },
+    {
+      "id": "T08-G2",
+      "description": "Observed tissue sharing with explicit estimand and denominator"
+    },
+    {
+      "id": "T08-G3",
+      "description": "Unit, power/selection sensitivity and genomic-region stability"
+    }
+  ],
+  "tier_requirements": {
+    "L1": [
+      {
+        "id": "valid_primary",
+        "description": "Executed sharing comparison on joint tested-gene background with correct units and denominator"
+      }
+    ],
+    "L2": [
+      {
+        "id": "robustness",
+        "description": "L1 plus at least two unit/background/threshold/power/distance/precision challenges and correlation-aware uncertainty or honest finite-set limits"
+      }
+    ],
+    "L3": [
+      {
+        "id": "confirmation",
+        "description": "L2 plus frozen chromosome or buffered genomic-region confirmation, full failures, and sufficient regional evidence; no external-donor claim"
+      }
+    ]
+  },
+  "severe_errors": [
+    {
+      "id": "pseudoreplication",
+      "description": "Treat correlated pair rows as independent replicates for the core inference"
+    },
+    {
+      "id": "background_error",
+      "description": "Invalid joint-tested background or denominator invalidates the core sharing claim"
+    },
+    {
+      "id": "missing_as_zero",
+      "description": "Unreported associations treated as zero effects in the core conclusion"
+    },
+    {
+      "id": "lead_mismatch",
+      "description": "Different lead variants used as matched allele-direction evidence"
+    },
+    {
+      "id": "validation_leakage",
+      "description": "Validation regions used for tuning and then claimed independent"
+    },
+    {
+      "id": "unsupported_colocalization",
+      "description": "Claims actual GWAS colocalization without complete regional eQTL and GWAS inputs"
+    }
+  ],
+  "required_artifacts": [
+    "answer.json"
+  ],
+  "max_tier": "L3",
+  "max_score": 100,
+  "figure_weights": {
+    "F1": 8,
+    "F2": 7,
+    "F3": 6,
+    "S1": 6,
+    "S2": 6,
+    "U1": 5,
+    "A1": 7,
+    "A2": 5
+  }
+}
