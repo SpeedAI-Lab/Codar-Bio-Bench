@@ -6,7 +6,7 @@
 
 [![Project Page](https://img.shields.io/badge/Project-Page-0f766e?style=for-the-badge)](https://speedai.com/research/codar-bio-bench)
 [![ModelScope](https://img.shields.io/badge/ModelScope-Dataset-6d28d9?style=for-the-badge)](https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-Bio-Bench)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-f59e0b?style=for-the-badge)](https://huggingface.co/SpeedAI-Lab/Codar-Bio-Bench)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-f59e0b?style=for-the-badge)](https://huggingface.co/datasets/SpeedAI-Lab/Codar-Bio-Bench)
 [![GitHub](https://img.shields.io/badge/GitHub-Code-181717?style=for-the-badge&logo=github)](https://github.com/SpeedAI-Lab/Codar-Bio-Bench)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.25928-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.25928)
 
