@@ -2,15 +2,30 @@
 
 **Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring**
 
-[Quick start](#quick-start) · [Task catalog](#task-catalog) · [Data guide](docs/data.md) · [Run an agent](docs/running.md) · [Evaluation](docs/evaluation.md) · [Citation](CITATION.bib) · [中文指南](docs/zh.md)
+[Paper](https://arxiv.org/html/2612.25928v1) · [Dataset](https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-Bio-Bench) · [Quick start](#quick-start) · [Task catalog](#task-catalog) · [Data guide](docs/data.md) · [Run an agent](docs/running.md) · [Evaluation](docs/evaluation.md) · [Citation](CITATION.bib) · [中文指南](docs/zh.md)
 
 Codar-Bio-Bench asks an agent to conduct a study, not match a reference answer. Given a question and a prepared dataset, the agent chooses a method, runs the analysis, tests the stability of its findings, and links each claim to a report, a plot, and the table behind it. A defensible negative or inconclusive result can earn full credit.
+
+## Why Codar-Bio-Bench
+
+- **A challenging study suite.** 20 studies across six omics areas and 0.39 MB–16.4 GB of data, covering 13 association studies, 4 prediction tasks, and 3 method audits. Agents choose their methods and can earn credit for justified negative, inconclusive, or non-estimable findings.
+- **A four-signal evidence protocol.** We evaluate research outcome, multimodal figure verification against source tables, execution process, and resource efficiency. The protocol includes 347 research criteria, 62 figure units, six process dimensions with verified quotations, error caps, and separate evidence tiers.
+- **Broad empirical coverage.** We compare eight agent systems on DeepSeek-V4.1-Flash-1017 and eight base models in Codar, for 15 configurations and 300 runs under one protocol.
+
+## Core findings
+
+- Mean scores span **34.61 points across agents** (44.70–79.32) and **34.68 points across models** (57.09–91.76), using unrounded means.
+- Reproducibility trails question framing by **46.9 percentage points** on average, and figure legibility trails chart selection by **29.4 points**; the same pattern appears across base models.
+- Outcome and trajectory scores correlate only weakly in the agent comparison (**r = 0.28**).
+- Aggregate scores can conceal validation gaps: **34 of 171 studies scoring at least 70** fall short of the evidence requirement, while **61 meet it but score below 70**.
+- More tokens do not reliably imply stronger outcomes: in Codar, the highest-scoring model uses the lowest observed token budget, while DeepSeek uses **17.3×** as many tokens.
+- Aggregate scores alone cannot establish whether an agent performed the validation checks required to support its conclusions.
 
 | Task release | Studies | Research criteria | Figure units | Contract |
 | --- | ---: | ---: | ---: | --- |
 | 0.6.0 | 20 | 347 | 62 | `answer-only-v1` |
 
-**What is included:** original prompts, scoring rubrics, environment recipes, a local command adapter, and tools for outcome and trajectory review. **The input directories are intentionally empty.** Git contains no study datasets, agent binaries, model credentials, or archived submissions. The commands below do not fetch data.
+**What is included:** original prompts, scoring rubrics, environment recipes, a local command adapter, and tools for outcome and trajectory review. **The input directories are intentionally empty.** Git contains no study datasets, agent binaries, model credentials, or archived submissions. The dataset snapshot is available on [ModelScope](https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-Bio-Bench). The commands below do not fetch data.
 
 ## Quick start
 
@@ -66,11 +81,14 @@ Select an ID to open the **original prompt**. English summaries below are naviga
 | [T19](tasks/T19/instruction.md) | Medical-gene coverage and variant representation | Audit | 20 | 3 | [Rubric](evaluation/T19/rubric.md) |
 | [T20](tasks/T20/instruction.md) | Paired-donor stimulation and cell composition | Association | 19 | 3 | [Rubric](evaluation/T20/rubric.md) |
 
-## Reading a result
+## Evaluation signals
 
-- **Outcome:** research and figures contribute up to 50 points each. For a strict pass the score must reach 70, the evidence tier must reach L2 or L3, and no confirmed core error or fabrication may apply.
-- **Process:** six dimensions are assessed from the execution trace, with quotations checked against the recorded text. Process points never increase the outcome grade.
-- **Efficiency:** report elapsed time and, when the adapter exposes them, turns, input/output tokens and cache hits. A missing metric is not zero.
+- **Research outcome:** research quality contributes up to 50 points, and figures contribute up to 50 points; research and figure scores are also reported separately before caps.
+- **Multimodal figure verification:** plots are checked against their source tables, including mark-to-table consistency, labels and denominators, statistical annotations, completeness, display-size legibility, and color accessibility.
+- **Execution process:** six dimensions are assessed from the execution trace, with quotations checked against the recorded text. Process points never increase the outcome grade.
+- **Resource efficiency:** report elapsed time and, when the adapter exposes them, turns, input/output tokens and cache hits. A missing metric is not zero.
+
+For a strict pass the score must reach 70, the evidence tier must reach L2 or L3, and no confirmed core error or fabrication may apply. Evidence tiers are recorded separately from the aggregate score.
 
 The local adapter is not the original hosted infrastructure. Comparative runs require the same data export, isolation, resource budget, solver configuration, and judging protocol. This repository does not include a hidden-validation service or reproduce the paper's historical runs on its own.
 
